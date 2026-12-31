@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "owlbright" do
-  version "0.2.1"
-  sha256 "d6beceb2429aee6b7384b27ad0f7104446bf76f0a4093d99297a1587b2bafb00"
+  version "0.2.2"
+  sha256 "be05531deb3f06166920cf358e86c932b5cc59afa58d0b6530fec5637fb107a5"
 
   url "https://github.com/Owlbright/owlbright/releases/download/v#{version}/Owlbright-#{version}-arm64.zip"
   name "Owlbright"
